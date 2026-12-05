@@ -30,14 +30,14 @@ Aqui você encontra projetos variados, desde aplicações desktop em C# até sis
 
 ## Estrutura e manutenção
 
-- `index.html` + `script.js` + `style.css`: página principal (Sobre, Projetos, Tecnologias).
-- `projetos.js`: **fonte única** de dados dos projetos. Os cards da home e as páginas de detalhes são gerados a partir dele.
-- `projeto.html` + `projeto.js` + `projeto.css`: página de detalhes, acessada por `projeto.html?id=<id-do-projeto>`.
+- `index.html` + `js/script.js` + `css/style.css`: página principal (Sobre, Projetos, Tecnologias).
+- `js/projetos.js`: **fonte única** de dados dos projetos. Os cards da home e as páginas de detalhes são gerados a partir dele.
+- `projeto.html` + `js/projeto.js` + `css/projeto.css`: página de detalhes, acessada por `projeto.html?id=<id-do-projeto>`.
 
 ### Adicionar prints a um projeto
 
 1. Salve as imagens em `imagens/projetos/<id>/` (ex.: `imagens/projetos/fortis/pedidos.png`).
-2. No `projetos.js`, preencha o campo `prints` do projeto:
+2. No `js/projetos.js`, preencha o campo `prints` do projeto:
 
 ```js
 prints: [
