@@ -28,6 +28,30 @@ Aqui você encontra projetos variados, desde aplicações desktop em C# até sis
 
 ---
 
+## Estrutura e manutenção
+
+- `index.html` + `script.js` + `style.css`: página principal (Sobre, Projetos, Tecnologias).
+- `projetos.js`: **fonte única** de dados dos projetos. Os cards da home e as páginas de detalhes são gerados a partir dele.
+- `projeto.html` + `projeto.js` + `projeto.css`: página de detalhes, acessada por `projeto.html?id=<id-do-projeto>`.
+
+### Adicionar prints a um projeto
+
+1. Salve as imagens em `imagens/projetos/<id>/` (ex.: `imagens/projetos/fortis/pedidos.png`).
+2. No `projetos.js`, preencha o campo `prints` do projeto:
+
+```js
+prints: [
+  { src: 'imagens/projetos/fortis/home.png', legenda: 'Dashboard de vendas' },
+  { src: 'imagens/projetos/fortis/pedidos.png', legenda: 'Lista de pedidos' }
+]
+```
+
+### Adicionar um novo projeto
+
+Copie um bloco existente em `window.PROJETOS`, troque o `id` (usado na URL) e preencha os campos. Use `repoPrivado: true` para repositórios privados e `capaTipo: 'logo'` quando a capa for um logo.
+
+---
+
 ## Links
 
 - [GitHub](https://github.com/Nathan-Dev-udia)
